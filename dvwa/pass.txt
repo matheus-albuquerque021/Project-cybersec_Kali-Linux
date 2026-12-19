@@ -1,0 +1,6 @@
+123456
+passwd123
+msfadmin
+teste01
+password
+admin123
